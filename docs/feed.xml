@@ -5,8 +5,15 @@
 <link rel="self" href="https://gmannerhj.github.io/daily-price-trackers/feed.xml"/>
 <link href="https://gmannerhj.github.io/daily-price-trackers/"/>
 <id>https://gmannerhj.github.io/daily-price-trackers/</id>
-<updated>2026-11-28T15:39:18Z</updated>
+<updated>2026-11-29T15:40:17Z</updated>
 <author><name>Daily price trackers</name></author>
+<entry>
+<title>Language-model API prices: price changes: 39, new: 59, removed: 40 (2026-11-29)</title>
+<link href="https://gmannerhj.github.io/daily-price-trackers/llm-prices/changes.html#d2026-11-29"/>
+<id>https://gmannerhj.github.io/daily-price-trackers/llm-prices/changes.html#d2026-11-29</id>
+<updated>2026-11-29T15:40:17Z</updated>
+<summary>Language-model API prices: price changes: 39, new: 59, removed: 40 (2026-11-29)</summary>
+</entry>
 <entry>
 <title>Language-model API prices: price changes: 89, new: 45, removed: 20 (2026-11-28)</title>
 <link href="https://gmannerhj.github.io/daily-price-trackers/llm-prices/changes.html#d2026-11-28"/>
