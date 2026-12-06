@@ -5,8 +5,15 @@
 <link rel="self" href="https://gmannerhj.github.io/daily-price-trackers/feed.xml"/>
 <link href="https://gmannerhj.github.io/daily-price-trackers/"/>
 <id>https://gmannerhj.github.io/daily-price-trackers/</id>
-<updated>2026-12-05T15:44:56Z</updated>
+<updated>2026-12-06T15:46:40Z</updated>
 <author><name>Daily price trackers</name></author>
+<entry>
+<title>Language-model API prices: price changes: 55, new: 27, removed: 19 (2026-12-06)</title>
+<link href="https://gmannerhj.github.io/daily-price-trackers/llm-prices/changes.html#d2026-12-06"/>
+<id>https://gmannerhj.github.io/daily-price-trackers/llm-prices/changes.html#d2026-12-06</id>
+<updated>2026-12-06T15:46:40Z</updated>
+<summary>Language-model API prices: price changes: 55, new: 27, removed: 19 (2026-12-06)</summary>
+</entry>
 <entry>
 <title>GPU rental prices: price changes: 80, new: 0, removed: 0 (2026-12-05)</title>
 <link href="https://gmannerhj.github.io/daily-price-trackers/gpu-rental-prices/changes.html#d2026-12-05"/>
