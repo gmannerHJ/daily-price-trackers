@@ -1,0 +1,116 @@
+{"source":"verda","provider":"Verda","instance_type":"1A100.22V","gpu_model":"A100 80GB","gpu_count":1,"vram_gb":80,"price_usd_per_hour":1.292,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1A100.22V","gpu_model":"A100 80GB","gpu_count":1,"vram_gb":80,"price_usd_per_hour":2.584,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1A100.40S.22V","gpu_model":"A100 40GB","gpu_count":1,"vram_gb":40,"price_usd_per_hour":0.866,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1A100.40S.22V","gpu_model":"A100 40GB","gpu_count":1,"vram_gb":40,"price_usd_per_hour":1.732,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1A6000.10V","gpu_model":"RTX A6000","gpu_count":1,"vram_gb":48,"price_usd_per_hour":0.4755,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1A6000.10V","gpu_model":"RTX A6000","gpu_count":1,"vram_gb":48,"price_usd_per_hour":0.951,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1B200.30V","gpu_model":"B200","gpu_count":1,"vram_gb":180,"price_usd_per_hour":5.22,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1B200.30V","gpu_model":"B200","gpu_count":1,"vram_gb":180,"price_usd_per_hour":10.44,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1B300.30V","gpu_model":"B300","gpu_count":1,"vram_gb":268,"price_usd_per_hour":6.925,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1B300.30V","gpu_model":"B300","gpu_count":1,"vram_gb":268,"price_usd_per_hour":13.85,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1GB300.32V","gpu_model":"GB300","gpu_count":1,"vram_gb":288,"price_usd_per_hour":7.964,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1GB300.32V","gpu_model":"GB300","gpu_count":1,"vram_gb":288,"price_usd_per_hour":15.93,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1H100.80S.30V","gpu_model":"H100","gpu_count":1,"vram_gb":80,"price_usd_per_hour":2.81,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1H100.80S.30V","gpu_model":"H100","gpu_count":1,"vram_gb":80,"price_usd_per_hour":5.619,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1H100.80S.32V","gpu_model":"H100","gpu_count":1,"vram_gb":80,"price_usd_per_hour":2.81,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1H100.80S.32V","gpu_model":"H100","gpu_count":1,"vram_gb":80,"price_usd_per_hour":5.619,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1H200.141S.44V","gpu_model":"H200","gpu_count":1,"vram_gb":141,"price_usd_per_hour":3.701,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1H200.141S.44V","gpu_model":"H200","gpu_count":1,"vram_gb":141,"price_usd_per_hour":7.402,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1L40S.20V","gpu_model":"L40S","gpu_count":1,"vram_gb":48,"price_usd_per_hour":0.979,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1L40S.20V","gpu_model":"L40S","gpu_count":1,"vram_gb":48,"price_usd_per_hour":1.958,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1RTX6000ADA.10V","gpu_model":"RTX 6000 Ada","gpu_count":1,"vram_gb":48,"price_usd_per_hour":0.861,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1RTX6000ADA.10V","gpu_model":"RTX 6000 Ada","gpu_count":1,"vram_gb":48,"price_usd_per_hour":1.722,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1RTXPRO4500.14V","gpu_model":"RTX 4500 PRO","gpu_count":1,"vram_gb":32,"price_usd_per_hour":0.5,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1RTXPRO4500.14V","gpu_model":"RTX 4500 PRO","gpu_count":1,"vram_gb":32,"price_usd_per_hour":1.0,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1RTXPRO6000.30V","gpu_model":"RTX PRO 6000","gpu_count":1,"vram_gb":96,"price_usd_per_hour":1.575,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1RTXPRO6000.30V","gpu_model":"RTX PRO 6000","gpu_count":1,"vram_gb":96,"price_usd_per_hour":3.149,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1RTXPRO6000.30V.CC","gpu_model":"RTX PRO 6000 CC","gpu_count":1,"vram_gb":96,"price_usd_per_hour":1.606,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1RTXPRO6000.30V.CC","gpu_model":"RTX PRO 6000 CC","gpu_count":1,"vram_gb":96,"price_usd_per_hour":3.212,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1V100.4V","gpu_model":"Tesla V100","gpu_count":1,"vram_gb":16,"price_usd_per_hour":0.1355,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"1V100.4V","gpu_model":"Tesla V100","gpu_count":1,"vram_gb":16,"price_usd_per_hour":0.271,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2A100.44V","gpu_model":"A100 80GB","gpu_count":2,"vram_gb":80,"price_usd_per_hour":2.584,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2A100.44V","gpu_model":"A100 80GB","gpu_count":2,"vram_gb":80,"price_usd_per_hour":5.168,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2A6000.20V","gpu_model":"RTX A6000","gpu_count":2,"vram_gb":48,"price_usd_per_hour":0.951,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2A6000.20V","gpu_model":"RTX A6000","gpu_count":2,"vram_gb":48,"price_usd_per_hour":1.902,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2B200.60V","gpu_model":"B200","gpu_count":2,"vram_gb":180,"price_usd_per_hour":10.44,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2B200.60V","gpu_model":"B200","gpu_count":2,"vram_gb":180,"price_usd_per_hour":20.88,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2B200.60V.CC.AMD","gpu_model":"B200 CC","gpu_count":2,"vram_gb":180,"price_usd_per_hour":10.65,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2B200.60V.CC.AMD","gpu_model":"B200 CC","gpu_count":2,"vram_gb":180,"price_usd_per_hour":21.3,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2B200.60V.CC.INTEL","gpu_model":"B200 CC","gpu_count":2,"vram_gb":180,"price_usd_per_hour":10.65,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2B200.60V.CC.INTEL","gpu_model":"B200 CC","gpu_count":2,"vram_gb":180,"price_usd_per_hour":21.3,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2B300.60V","gpu_model":"B300","gpu_count":2,"vram_gb":268,"price_usd_per_hour":13.85,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2B300.60V","gpu_model":"B300","gpu_count":2,"vram_gb":268,"price_usd_per_hour":27.7,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2GB300.64V","gpu_model":"GB300","gpu_count":2,"vram_gb":288,"price_usd_per_hour":15.93,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2GB300.64V","gpu_model":"GB300","gpu_count":2,"vram_gb":288,"price_usd_per_hour":31.86,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2H100.80S.80V","gpu_model":"H100","gpu_count":2,"vram_gb":80,"price_usd_per_hour":5.619,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2H100.80S.80V","gpu_model":"H100","gpu_count":2,"vram_gb":80,"price_usd_per_hour":11.24,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2H200.141S.88V","gpu_model":"H200","gpu_count":2,"vram_gb":141,"price_usd_per_hour":7.402,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2H200.141S.88V","gpu_model":"H200","gpu_count":2,"vram_gb":141,"price_usd_per_hour":14.8,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2L40S.40V","gpu_model":"L40S","gpu_count":2,"vram_gb":48,"price_usd_per_hour":1.958,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2L40S.40V","gpu_model":"L40S","gpu_count":2,"vram_gb":48,"price_usd_per_hour":3.916,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2RTX6000ADA.20V","gpu_model":"RTX 6000 Ada","gpu_count":2,"vram_gb":48,"price_usd_per_hour":1.722,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2RTX6000ADA.20V","gpu_model":"RTX 6000 Ada","gpu_count":2,"vram_gb":48,"price_usd_per_hour":3.444,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2RTXPRO6000.60V","gpu_model":"RTX PRO 6000","gpu_count":2,"vram_gb":96,"price_usd_per_hour":3.149,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2RTXPRO6000.60V","gpu_model":"RTX PRO 6000","gpu_count":2,"vram_gb":96,"price_usd_per_hour":6.298,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2V100.10V","gpu_model":"Tesla V100","gpu_count":2,"vram_gb":16,"price_usd_per_hour":0.271,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"2V100.10V","gpu_model":"Tesla V100","gpu_count":2,"vram_gb":16,"price_usd_per_hour":0.542,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4A100.88V","gpu_model":"A100 80GB","gpu_count":4,"vram_gb":80,"price_usd_per_hour":5.168,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4A100.88V","gpu_model":"A100 80GB","gpu_count":4,"vram_gb":80,"price_usd_per_hour":10.34,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4A6000.40V","gpu_model":"RTX A6000","gpu_count":4,"vram_gb":48,"price_usd_per_hour":1.902,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4A6000.40V","gpu_model":"RTX A6000","gpu_count":4,"vram_gb":48,"price_usd_per_hour":3.804,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B200.120V","gpu_model":"B200","gpu_count":4,"vram_gb":180,"price_usd_per_hour":20.88,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B200.120V","gpu_model":"B200","gpu_count":4,"vram_gb":180,"price_usd_per_hour":41.76,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B200.120V.CC.AMD","gpu_model":"B200 CC","gpu_count":4,"vram_gb":180,"price_usd_per_hour":21.3,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B200.120V.CC.AMD","gpu_model":"B200 CC","gpu_count":4,"vram_gb":180,"price_usd_per_hour":42.6,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B200.120V.CC.INTEL","gpu_model":"B200 CC","gpu_count":4,"vram_gb":180,"price_usd_per_hour":21.3,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B200.120V.CC.INTEL","gpu_model":"B200 CC","gpu_count":4,"vram_gb":180,"price_usd_per_hour":42.6,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B300.120V","gpu_model":"B300","gpu_count":4,"vram_gb":268,"price_usd_per_hour":27.7,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B300.120V","gpu_model":"B300","gpu_count":4,"vram_gb":268,"price_usd_per_hour":55.4,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B300.120V.CC.AMD","gpu_model":"B300 CC","gpu_count":4,"vram_gb":268,"price_usd_per_hour":28.25,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B300.120V.CC.AMD","gpu_model":"B300 CC","gpu_count":4,"vram_gb":268,"price_usd_per_hour":56.51,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B300.120V.CC.INTEL","gpu_model":"B300 CC","gpu_count":4,"vram_gb":268,"price_usd_per_hour":28.25,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4B300.120V.CC.INTEL","gpu_model":"B300 CC","gpu_count":4,"vram_gb":268,"price_usd_per_hour":56.51,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4GB300.128V","gpu_model":"GB300","gpu_count":4,"vram_gb":288,"price_usd_per_hour":31.86,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4GB300.128V","gpu_model":"GB300","gpu_count":4,"vram_gb":288,"price_usd_per_hour":63.71,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4H100.80S.176V","gpu_model":"H100","gpu_count":4,"vram_gb":80,"price_usd_per_hour":11.24,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4H100.80S.176V","gpu_model":"H100","gpu_count":4,"vram_gb":80,"price_usd_per_hour":22.48,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4H200.141S.176V","gpu_model":"H200","gpu_count":4,"vram_gb":141,"price_usd_per_hour":14.8,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4H200.141S.176V","gpu_model":"H200","gpu_count":4,"vram_gb":141,"price_usd_per_hour":29.61,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4L40S.80V","gpu_model":"L40S","gpu_count":4,"vram_gb":48,"price_usd_per_hour":3.916,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4L40S.80V","gpu_model":"L40S","gpu_count":4,"vram_gb":48,"price_usd_per_hour":7.832,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4RTX6000ADA.40V","gpu_model":"RTX 6000 Ada","gpu_count":4,"vram_gb":48,"price_usd_per_hour":3.444,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4RTX6000ADA.40V","gpu_model":"RTX 6000 Ada","gpu_count":4,"vram_gb":48,"price_usd_per_hour":6.888,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4RTXPRO6000.120V","gpu_model":"RTX PRO 6000","gpu_count":4,"vram_gb":96,"price_usd_per_hour":6.298,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4RTXPRO6000.120V","gpu_model":"RTX PRO 6000","gpu_count":4,"vram_gb":96,"price_usd_per_hour":12.6,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4V100.20V","gpu_model":"Tesla V100","gpu_count":4,"vram_gb":16,"price_usd_per_hour":0.542,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"4V100.20V","gpu_model":"Tesla V100","gpu_count":4,"vram_gb":16,"price_usd_per_hour":1.084,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8A100.176V","gpu_model":"A100 80GB","gpu_count":8,"vram_gb":80,"price_usd_per_hour":10.34,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8A100.176V","gpu_model":"A100 80GB","gpu_count":8,"vram_gb":80,"price_usd_per_hour":20.67,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8A100.40S.176V","gpu_model":"A100 40GB","gpu_count":8,"vram_gb":40,"price_usd_per_hour":6.928,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8A100.40S.176V","gpu_model":"A100 40GB","gpu_count":8,"vram_gb":40,"price_usd_per_hour":13.86,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8A6000.80V","gpu_model":"RTX A6000","gpu_count":8,"vram_gb":48,"price_usd_per_hour":3.804,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8A6000.80V","gpu_model":"RTX A6000","gpu_count":8,"vram_gb":48,"price_usd_per_hour":7.608,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B200.240V","gpu_model":"B200","gpu_count":8,"vram_gb":180,"price_usd_per_hour":41.76,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B200.240V","gpu_model":"B200","gpu_count":8,"vram_gb":180,"price_usd_per_hour":83.52,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B200.240V.CC.AMD","gpu_model":"B200 CC","gpu_count":8,"vram_gb":180,"price_usd_per_hour":42.6,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B200.240V.CC.AMD","gpu_model":"B200 CC","gpu_count":8,"vram_gb":180,"price_usd_per_hour":85.19,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B200.240V.CC.INTEL","gpu_model":"B200 CC","gpu_count":8,"vram_gb":180,"price_usd_per_hour":42.6,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B200.240V.CC.INTEL","gpu_model":"B200 CC","gpu_count":8,"vram_gb":180,"price_usd_per_hour":85.19,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B300.240V","gpu_model":"B300","gpu_count":8,"vram_gb":268,"price_usd_per_hour":55.4,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B300.240V","gpu_model":"B300","gpu_count":8,"vram_gb":268,"price_usd_per_hour":110.8,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B300.240V.CC.AMD","gpu_model":"B300 CC","gpu_count":8,"vram_gb":268,"price_usd_per_hour":56.51,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B300.240V.CC.AMD","gpu_model":"B300 CC","gpu_count":8,"vram_gb":268,"price_usd_per_hour":113.0,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B300.240V.CC.INTEL","gpu_model":"B300 CC","gpu_count":8,"vram_gb":268,"price_usd_per_hour":56.51,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8B300.240V.CC.INTEL","gpu_model":"B300 CC","gpu_count":8,"vram_gb":268,"price_usd_per_hour":113.0,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8H100.80S.176V","gpu_model":"H100","gpu_count":8,"vram_gb":80,"price_usd_per_hour":22.48,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8H100.80S.176V","gpu_model":"H100","gpu_count":8,"vram_gb":80,"price_usd_per_hour":44.95,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8H200.141S.176V","gpu_model":"H200","gpu_count":8,"vram_gb":141,"price_usd_per_hour":29.61,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8H200.141S.176V","gpu_model":"H200","gpu_count":8,"vram_gb":141,"price_usd_per_hour":59.22,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8L40S.160V","gpu_model":"L40S","gpu_count":8,"vram_gb":48,"price_usd_per_hour":7.832,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8L40S.160V","gpu_model":"L40S","gpu_count":8,"vram_gb":48,"price_usd_per_hour":15.66,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8RTX6000ADA.80V","gpu_model":"RTX 6000 Ada","gpu_count":8,"vram_gb":48,"price_usd_per_hour":6.888,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8RTX6000ADA.80V","gpu_model":"RTX 6000 Ada","gpu_count":8,"vram_gb":48,"price_usd_per_hour":13.78,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8RTXPRO6000.240V","gpu_model":"RTX PRO 6000","gpu_count":8,"vram_gb":96,"price_usd_per_hour":12.6,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8RTXPRO6000.240V","gpu_model":"RTX PRO 6000","gpu_count":8,"vram_gb":96,"price_usd_per_hour":25.19,"pricing":"on_demand","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8V100.40V","gpu_model":"Tesla V100","gpu_count":8,"vram_gb":16,"price_usd_per_hour":1.084,"pricing":"interruptible","region":null}
+{"source":"verda","provider":"Verda","instance_type":"8V100.40V","gpu_model":"Tesla V100","gpu_count":8,"vram_gb":16,"price_usd_per_hour":2.168,"pricing":"on_demand","region":null}

@@ -61,3 +61,4 @@
 {"date":"2026-12-11","fetched_at":"2026-12-11T23:42:04Z","previous_date":"2026-12-10","rows":1612,"changes":0,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
 {"date":"2026-12-12","fetched_at":"2026-12-12T22:25:14Z","previous_date":"2026-12-11","rows":1612,"changes":0,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
 {"date":"2026-12-13","fetched_at":"2026-12-13T21:53:16Z","previous_date":"2026-12-12","rows":1612,"changes":0,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
+{"date":"2026-12-15","fetched_at":"2026-12-15T02:04:25Z","previous_date":"2026-12-13","rows":116,"changes":0,"sources":{"azure":{"ok":false,"rows":0,"error":"HTTPError: HTTP Error 429: Too Many Requests"},"verda":{"ok":true,"rows":116}}}
