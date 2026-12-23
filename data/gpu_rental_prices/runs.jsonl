@@ -69,3 +69,4 @@
 {"date":"2026-12-20","fetched_at":"2026-12-20T12:33:51Z","previous_date":"2026-12-19","rows":1612,"changes":0,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
 {"date":"2026-12-21","fetched_at":"2026-12-21T15:42:04Z","previous_date":"2026-12-20","rows":1612,"changes":0,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
 {"date":"2026-12-22","fetched_at":"2026-12-22T14:17:46Z","previous_date":"2026-12-21","rows":1612,"changes":114,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
+{"date":"2026-12-23","fetched_at":"2026-12-23T13:59:29Z","previous_date":"2026-12-22","rows":1612,"changes":42,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
