@@ -78,3 +78,4 @@
 {"date":"2026-12-29","fetched_at":"2026-12-29T15:10:55Z","previous_date":"2026-12-28","rows":15989,"changes":199,"sources":{"litellm":{"ok":true,"rows":5559},"models.dev":{"ok":true,"rows":10430}}}
 {"date":"2026-12-30","fetched_at":"2026-12-30T14:29:42Z","previous_date":"2026-12-29","rows":16002,"changes":199,"sources":{"litellm":{"ok":true,"rows":5563},"models.dev":{"ok":true,"rows":10439}}}
 {"date":"2026-12-31","fetched_at":"2026-12-31T14:41:36Z","previous_date":"2026-12-30","rows":16045,"changes":256,"sources":{"litellm":{"ok":true,"rows":5572},"models.dev":{"ok":true,"rows":10473}}}
+{"date":"2027-01-01","fetched_at":"2027-01-01T15:06:06Z","previous_date":"2026-12-31","rows":16127,"changes":370,"sources":{"litellm":{"ok":true,"rows":5640},"models.dev":{"ok":true,"rows":10487}}}
