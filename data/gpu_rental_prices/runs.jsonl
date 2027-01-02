@@ -79,3 +79,4 @@
 {"date":"2026-12-30","fetched_at":"2026-12-30T14:30:27Z","previous_date":"2026-12-29","rows":116,"changes":80,"sources":{"azure":{"ok":false,"rows":0,"error":"HTTPError: HTTP Error 429: Too Many Requests"},"verda":{"ok":true,"rows":116}}}
 {"date":"2026-12-31","fetched_at":"2026-12-31T14:41:53Z","previous_date":"2026-12-30","rows":1612,"changes":0,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
 {"date":"2027-01-01","fetched_at":"2027-01-01T15:06:32Z","previous_date":"2026-12-31","rows":1612,"changes":101,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
+{"date":"2027-01-02","fetched_at":"2027-01-02T13:53:04Z","previous_date":"2027-01-01","rows":1612,"changes":60,"sources":{"azure":{"ok":true,"rows":1496},"verda":{"ok":true,"rows":116}}}
